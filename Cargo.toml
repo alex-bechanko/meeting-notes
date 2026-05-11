@@ -4,3 +4,12 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+anyhow = "1"
+chrono = "0.4"
+clap = { version = "4.6.1", features = ["derive"] }
+dirs = "5"
+handlebars = "6"
+open = "5"
+serde = { version = "1", features = ["derive"] }
+google-calendar3 = "5"
+tokio = { version = "1", features = ["full"] }
